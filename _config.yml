@@ -1,0 +1,4 @@
+title: kimmell.net
+permalink: /blog/:title/
+future: true
+exclude: [README.md]

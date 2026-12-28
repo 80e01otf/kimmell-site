@@ -18,3 +18,9 @@ article{border-top:1px solid #d4d4d8;padding:24px 0}
 article h2{font-size:20px;margin:0 0 4px}
 .date{font-size:14px}
 footer{text-align:center;padding:24px;font-size:14px}
+.post{max-width:720px}
+.post img{display:block;width:100%;height:auto;margin:16px 0 24px}
+.post p{margin:0 0 16px}
+.entry{border-top:1px solid #d4d4d8;padding:24px 0}
+.entry h2{font-size:20px;margin:0 0 4px}
+.entry a{color:#14532d}

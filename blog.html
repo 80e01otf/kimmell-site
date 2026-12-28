@@ -1,36 +1,11 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blog | kimmell.net</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header>
-<div class="wrap bar">
-<a class="brand" href="index.html">kimmell.net</a>
-<nav>
-<a href="projects.html">Projects</a>
-<a href="blog.html">Blog</a>
-<a href="mailto:[YOUR EMAIL]">Contact</a>
-</nav>
-</div>
-</header>
-<main class="wrap">
+---
+layout: default
+title: Blog
+---
 <h1>Blog</h1>
-<!-- Add new posts here, newest first -->
-<article>
-<h2>[Article title]</h2>
-<p class="date">[DATE]</p>
-<p>[One-line summary.]</p>
+{% for post in site.posts %}
+<article class="entry">
+<h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+<p class="date">{{ post.date | date: "%B %-d, %Y" }}</p>
 </article>
-<article>
-<h2>[Article title]</h2>
-<p class="date">[DATE]</p>
-<p>[One-line summary.]</p>
-</article>
-</main>
-<footer>[YOUR EMAIL] · [LINKEDIN URL]</footer>
-</body>
-</html>
+{% endfor %}

@@ -1,2 +1,0 @@
-# kimmell-site
-personal site
