@@ -1,6 +1,6 @@
 ---
 title: "FitDash: A Self-Hosted Fitness Dashboard"
-date: 2026-12-28
+date: 2026-11-19
 layout: post
 ---
 FitDash is a self-hosted dashboard that puts my weight, steps and calories on one page, styled after the early-2000s work of 2Advanced Studios.
