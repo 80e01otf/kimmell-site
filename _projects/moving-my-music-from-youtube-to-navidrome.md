@@ -1,5 +1,6 @@
 ---
 title: Moving My Music from YouTube to Navidrome
+date: 2026-12-28
 layout: post
 image: /images/posts/Screenshot 2026-12-28 112420.png
 image_alt: My very small collection of music that I've uploaded so far

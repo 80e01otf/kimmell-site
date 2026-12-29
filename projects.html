@@ -3,11 +3,10 @@ layout: default
 title: Projects
 ---
 <h1>Projects</h1>
-<article>
-<h2>[Project name]</h2>
-<p>[What you built and what it solved.]</p>
+{% assign projects = site.projects | sort: "date" | reverse %}
+{% for project in projects %}
+<article class="entry">
+<h2><a href="{{ project.url }}">{{ project.title }}</a></h2>
+<p class="date">{{ project.date | date: "%B %-d, %Y" }}</p>
 </article>
-<article>
-<h2>[Project name]</h2>
-<p>[What you built and what it solved.]</p>
-</article>
+{% endfor %}

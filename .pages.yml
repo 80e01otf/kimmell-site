@@ -16,3 +16,18 @@ content:
       - { name: image, type: image, label: Image }
       - { name: image_alt, type: string, label: Image description }
       - { name: body, type: rich-text, label: Text }
+  - name: projects
+    label: Projects
+    type: collection
+    path: _projects
+    filename: '{primary}.md'
+    view:
+      fields: [title, date]
+      primary: title
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: date, type: date, label: Date, required: true }
+      - { name: layout, type: string, default: post }
+      - { name: image, type: image, label: Image }
+      - { name: image_alt, type: string, label: Image description }
+      - { name: body, type: rich-text, label: Text }
