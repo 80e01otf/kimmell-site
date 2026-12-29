@@ -1,5 +1,5 @@
 ---
-title: Moving My Muisc from YouTube to Navidrone
+title: Moving My Music from YouTube to Navidrome
 layout: post
 image: /images/posts/Screenshot 2026-12-28 112420.png
 image_alt: My very small collection of music that I've uploaded so far
@@ -36,4 +36,4 @@ My server has no ads, supports background and offline playback, and keeps what I
 - **Media management:** working with Opus, MP3, FLAC and metadata.
 - **Safe file handling:** learning the difference between `rclone sync`, which can delete files on the destination, and `rclone copy`, which doesn’t. That one I learned the hard way, after some albums vanished.
 
-I think this was a great excercise in learning new systems and platforms.
+I think this was a great exercise in learning new systems and platforms.
