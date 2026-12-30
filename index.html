@@ -17,3 +17,15 @@ layout: default
 <p>Building, deploying and repairing infrastructure, from first install to fault diagnosis.</p>
 </div>
 </div>
+{% assign items = site.posts | concat: site.projects | sort: "date" | reverse %}
+{% if items.size > 0 %}
+<section class="recent">
+<h2>Recent activity</h2>
+{% for item in items limit: 5 %}
+<article class="entry">
+<h3><a href="{{ item.url }}">{{ item.title }}</a></h3>
+<p class="date">{% if item.collection == "projects" %}Project{% else %}Blog{% endif %} · {{ item.date | date: "%B %-d, %Y" }}</p>
+</article>
+{% endfor %}
+</section>
+{% endif %}
