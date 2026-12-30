@@ -13,7 +13,15 @@ h1,.hero h2{font-size:48px;letter-spacing:-1px;line-height:1.1;margin:0 0 12px}
 .hero{display:flex;flex-wrap:wrap;gap:0 24px}
 .col{flex:1 1 220px;align-self:center;padding:40px 0}
 .hero p,article p{color:#52525b;margin:0}
-.hero img{flex:1 1 320px;min-width:0;height:440px;object-fit:contain;align-self:flex-end}
+.compare{--pos:50%;position:relative;flex:0 1 361px;min-width:0;aspect-ratio:886/1080;margin:0 auto;align-self:center}
+.compare img{position:absolute;inset:0;display:block;width:100%;height:100%}
+.compare .ascii{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.handle{position:absolute;top:0;bottom:0;left:var(--pos);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 4px rgba(0,0,0,.6);pointer-events:none}
+.handle::after{content:"\2194";position:absolute;top:50%;left:50%;width:36px;height:36px;transform:translate(-50%,-50%);border-radius:50%;background:#111;color:#fff;border:2px solid #fff;font-size:18px;line-height:32px;text-align:center}
+.compare input{position:absolute;top:0;left:-22px;width:calc(100% + 44px);height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y;-webkit-appearance:none;appearance:none}
+.compare input::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px}
+.compare input::-moz-range-thumb{width:44px;height:44px;border:0}
+.compare:focus-within .handle::after{outline:3px solid #14532d;outline-offset:2px}
 article{border-top:1px solid #d4d4d8;padding:24px 0}
 article h2{font-size:20px;margin:0 0 4px}
 .date{font-size:14px}

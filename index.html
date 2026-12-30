@@ -6,7 +6,12 @@ layout: default
 <h1>sysadmin</h1>
 <p>Windows and Linux administrator supporting the defense industry from New England.</p>
 </div>
-<img src="images/photo.svg" alt="Portrait">
+<div class="compare">
+<img src="/images/photo.jpg" alt="Portrait of Andrew Kimmell" width="886" height="1080">
+<img class="ascii" src="/images/photo-ascii.jpg" alt="" width="886" height="1080">
+<span class="handle" aria-hidden="true"></span>
+<input type="range" min="0" max="100" value="50" step="any" aria-label="Slide between ASCII art and original photo" oninput="this.parentNode.style.setProperty('--pos',this.value+'%')" autocomplete="off">
+</div>
 <div class="col">
 <h2>&lt;infra&gt;</h2>
 <p>Building, deploying and repairing infrastructure, from first install to fault diagnosis.</p>
